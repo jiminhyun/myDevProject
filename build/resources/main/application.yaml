@@ -2,16 +2,19 @@ spring:
   application:
     name: LockStock
 
-  datasource:
-    url: jdbc:mysql://localhost:3306/lockstock?useSSL=false&serverTimezone=UTC
-    username: root
-    password: sdfae342436!
-    driver-class-name: com.mysql.cj.jdbc.Driver
 
-  jpa:
-    hibernate:
-      ddl-auto: update # 엔티티 변경 시 테이블 자동 반영
-    show-sql: true     # 콘솔에 SQL문 출력
-    properties:
-      hibernate:
-        dialect: org.hibernate.dialect.MySQLDialect
+#  datasource:
+#    url: jdbc:mysql://localhost:3306/lockstock?useSSL=false&serverTimezone=UTC
+#    username: root
+#    password: sdfae342436!
+#    driver-class-name: com.mysql.cj.jdbc.Driver
+#
+#  jpa:
+#    hibernate:
+#      ddl-auto: update # 엔티티 변경 시 테이블 자동 반영
+#    show-sql: true     # 콘솔에 SQL문 출력
+#    properties:
+#      hibernate:
+server:
+  port: 3342
+#        dialect: org.hibernate.dialect.MySQLDialect
