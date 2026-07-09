@@ -2,6 +2,26 @@ spring:
   application:
     name: LockStock
 
+  datasource:
+    # 127.0.0.1은 로컬, AWS 서버라면 해당 IP로 변경
+    url: jdbc:mysql://localhost:3306/lock_stock?useSSL=false&serverTimezone=UTC
+    username: root
+    password: ei32ikf
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update # JPA가 테이블을 자동으로 관리하게 할지 설정 (지금은 직접 생성하니까 'none'이나 'update' 권장)
+    show-sql: true
+
+  sql:
+    init:
+      mode: never # 데이터 초기화 스크립트 실행 강제 ->always, 안하고 싶다 never
+
+server:
+  port: 8080
+
+
 
 #  datasource:
 #    url: jdbc:mysql://localhost:3306/lockstock?useSSL=false&serverTimezone=UTC
@@ -15,6 +35,4 @@ spring:
 #    show-sql: true     # 콘솔에 SQL문 출력
 #    properties:
 #      hibernate:
-server:
-  port: 3342
 #        dialect: org.hibernate.dialect.MySQLDialect

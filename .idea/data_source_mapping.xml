@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/src/main/resources/data.sql" value="56ffab0c-0a41-48cd-b43c-dfb3e9389ecb" />
     <file url="file://$PROJECT_DIR$/src/main/resources/lockstock.sql" value="56ffab0c-0a41-48cd-b43c-dfb3e9389ecb" />
+    <file url="file://$PROJECT_DIR$/src/main/resources/schema.sql" value="56ffab0c-0a41-48cd-b43c-dfb3e9389ecb" />
   </component>
 </project>
